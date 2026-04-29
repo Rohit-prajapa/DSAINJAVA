@@ -1,0 +1,18 @@
+
+import java.util.Scanner;
+
+public class PrintnTo1 {
+    static void printNto1(int n){
+        if(n==0) return;
+        // printNto1(n-1);
+        System.out.print(n+" ");
+        printNto1(n-1);
+    }
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n;
+        System.out.println("enter the number");
+        n=sc.nextInt();
+        printNto1(n);
+    }
+}
